@@ -1,5 +1,3 @@
-# Tutorial
-
 We'll need to import a few namespaces into our application (as shown).
 ```cs
 using CoreMemoryBus;
