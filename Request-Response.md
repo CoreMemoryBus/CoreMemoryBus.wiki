@@ -62,10 +62,10 @@ public class CoffeeServer : IHandle<CoffeeRequest>
     {
         switch (message.Drinker)
         {
-            case "Frank": 
+            case "Alice": 
                 ReturnCoffee(message, CoffeeType.Hipster); 
                 break;
-            case "Ah Hong":
+            case "Bob":
                 ReturnCoffee(message, CoffeeType.Latte); 
                 break;
             default:
@@ -95,9 +95,9 @@ var responder = new RequestResponseHandler(theMemoryBus);
 theMemoryBus.Subscribe(responder);
 ```
 ```cs
-var request1 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Frank" };
-var request2 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Ah Hong" };
-var request3 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Martin" };
+var request1 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Alice" };
+var request2 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Bob" };
+var request3 = new CoffeeRequest(Guid.NewGuid()) { Drinker = "Charles" };
 ```
 ```cs
 CoffeeResult result1, result2, result3;
