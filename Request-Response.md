@@ -90,7 +90,7 @@ var coffeeServer = new CoffeeServer(theMemoryBus);
 theMemoryBus.Subscribe(coffeeServer);
 ```
 ```cs
-var responder = new RequestResponseHandler(theMemoryBus);
+var responder = new RequestResponseHandler<Guid>(theMemoryBus);
 theMemoryBus.Subscribe(responder);
 ```
 ```cs
