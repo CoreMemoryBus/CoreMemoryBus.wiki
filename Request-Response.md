@@ -85,7 +85,6 @@ public class CoffeeServer : IHandle<CoffeeRequest>
 ```cs
 var theMemoryBus = new MemoryBus();
 var coffeeServer = new CoffeeServer(theMemoryBus);
-theMemoryBus.Subscribe(coffeeServer);
 ```
 ```cs
 theMemoryBus.Subscribe(coffeeServer);
