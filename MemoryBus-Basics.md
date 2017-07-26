@@ -19,7 +19,7 @@ public class Greeting : Message
     public string Text { get; set; }
 }
 ```
-It's just an ordinary class. The ```Message``` base class is a "tag" base class with no implementation that allows the ```MemoryBus``` to identify this class as something that it can process.
+It's just an ordinary class. The [```Message```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus.Messages/Message.cs) base class is a "tag" base class with no implementation that allows the [```MemoryBus```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs) to identify this class as something that it can process.
 
 We need a handler to respond to our message type. 
 
