@@ -5,6 +5,7 @@ using CoreMemoryBus.Messaging;
 using CoreMemoryBus.Messages;
 ```
 In a message centric application we need a medium to transmit our messages. This is typically called a "message bus".
+Publishers publish messages onto the bus. Subscribers respond to messages of interest from the bus.
 
 In this toolset the message bus resides exclusively in-memory (hence the name [```MemoryBus```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs)). Other forms of message bus are network centric.
 ```cs
