@@ -21,7 +21,7 @@ public class Greeting : Message
     public string Text { get; set; }
 }
 ```
-It's just an ordinary class. The ```Message``` base class is a "tag" base class with no implementation that allows the ```MemoryBus``` to identify this class as something that it can handle.
+It's just an ordinary class. The ```Message``` base class is a "tag" base class with no implementation that allows the ```MemoryBus``` to identify this class as something that it can process.
 
 We need a handler to respond to our message type. 
 
