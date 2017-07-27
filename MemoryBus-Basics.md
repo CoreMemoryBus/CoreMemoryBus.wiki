@@ -7,7 +7,7 @@ using CoreMemoryBus.Messages;
 In a message centric application we need a medium to transmit our messages. This is typically called a "message bus".
 Publishers publish messages onto the bus. Subscribers respond to messages of interest from the bus.
 
-In this toolset the message bus resides exclusively in-memory (hence the name [```MemoryBus```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs)). Other forms of message bus are network centric.
+In this toolset the message bus resides exclusively in-memory (hence the name [`MemoryBus`](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs)). Other forms of message bus are network centric.
 ```cs
 var theBus = new MemoryBus();
 ```
@@ -20,7 +20,7 @@ public class Greeting : Message
     public string Text { get; set; }
 }
 ```
-It's just an ordinary class. The [```Message```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus.Messages/Message.cs) base class is a "tag" base class with no implementation that allows the [```MemoryBus```](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs) to identify this class as something that it can process.
+It's just an ordinary class. The [`Message`](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus.Messages/Message.cs) base class is a "tag" base class with no implementation that allows the [`MemoryBus`](https://github.com/CoreMemoryBus/CoreMemoryBus/blob/master/CoreMemoryBus/Messaging/MemoryBus.cs) to identify this class as something that it can process.
 
 We need a handler to respond to our message type. 
 
@@ -33,11 +33,11 @@ public class GreetingHandler : IHandle<Greeting>
     }
 }
 ```
-Note the ```IHandle<>``` interface - the message bus introspects for implementations of this interface to route messages to the ```void Handle(...) ``` implementation. 
+Note the `IHandle<>` interface - the message bus introspects for implementations of this interface to route messages to the `void Handle(...) ` implementation. 
 
-The "Handler" class is an ordinary class that can have other data, dependencies and implementations (including implementations of ```IHandle<>```).
+The "Handler" class is an ordinary class that can have other data, dependencies and implementations (including implementations of `IHandle<>`).
 
-We need to make the message bus aware of an instance of ```GreetingHandler``` which will handle the message...
+We need to make the message bus aware of an instance of `GreetingHandler` which will handle the message...
 ```cs
 var newHandler = new GreetingHandler();
 theBus.Subscribe(newHandler);
