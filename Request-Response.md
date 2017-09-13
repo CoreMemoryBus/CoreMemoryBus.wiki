@@ -72,7 +72,7 @@ Once the drinker is identified it publishes a result to an ```IPublisher``` impl
 in this case will be a ```MemoryBus```.
 
 **NOTE:** Observe how the ```CoffeeResult``` reply message is constructed with the same ```CorrelationId``` as the inbound 
-message. It is with this mechanism that we can assure the correct message is created for the correct publisher.
+message. It is with this mechanism that we can assure the correct reply is created for the correct request.
 
 ```cs
 public class CoffeeServer : IHandle<CoffeeRequest>
