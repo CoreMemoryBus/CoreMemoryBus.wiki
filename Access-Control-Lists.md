@@ -1,0 +1,1 @@
+Working in a message driven environment makes it easy to implement fine grained access control, which can be adjusted at run-time.
